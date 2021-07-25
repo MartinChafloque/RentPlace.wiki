@@ -4,6 +4,14 @@ Guaya:
 - Laura Rozo
 - Alejandra Suarez
 - Gabriela Ramirez
+
+![](https://i.imgur.com/Vetd7wj.jpg)
+
+19 años, quinto semestre
+
+Rol: 
+
+Responsabilidad: 
 - Harold Pinilla
 - Martin Chafloque 
 
@@ -11,7 +19,9 @@ Guaya:
 
 21 años, tercer semestre, me gusta el fútbol y el boxeo.
 
-Rol: Líder supremo   Responsabilidades: Ser un líder supremo
+Rol: Líder supremo   
+
+Responsabilidades: Ser un líder supremo
 
 
 
