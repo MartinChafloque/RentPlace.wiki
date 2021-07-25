@@ -9,5 +9,9 @@ Guaya:
 
 ![](https://i.imgur.com/CkConRZ.jpg) 
 
--dsalkflskfjñdkjfasdf
+21 años, tercer semestre, me gusta el fútbol y el boxeo.
+
+Rol: Líder supremo   Responsabilidades: Ser un líder supremo
+
+
 
