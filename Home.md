@@ -5,7 +5,7 @@ Guaya:
 - Alejandra Suarez
 - Gabriela Ramirez
 
-![](https://i.imgur.com/Vetd7wj.jpg)
+![](https://i.imgur.com/Vetd7wj.jpg?1)
 
 19 años, quinto semestre
 
