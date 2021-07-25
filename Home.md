@@ -9,7 +9,7 @@ Guaya:
 
 Rol: Diseñador
 
-Responsabilidad: Encargarse de la parte creativa del proyecto (dar detalles que hagan el proyecto más innovador e interesante). Dar iniciativa a realizar las actividades pendientes.
+Responsabilidades: Encargarse de la parte creativa del proyecto (dar detalles que hagan el proyecto más innovador e interesante). Dar iniciativa a realizar las actividades pendientes.
 
 - Alejandra Suarez
 
@@ -19,7 +19,7 @@ Responsabilidad: Encargarse de la parte creativa del proyecto (dar detalles que 
 
 Rol: Analista y aseguradora de calidad
 
-Responsabilidad: Encargarse de las ideas principales del proyecto y de garantizar el funcionamiento del proyecto. Soporte en la parte de programación.
+Responsabilidades: Encargarse de las ideas principales del proyecto y de garantizar el funcionamiento del proyecto. Soporte en la parte de programación.
 
 - Gabriela Ramirez
 
@@ -29,7 +29,7 @@ Responsabilidad: Encargarse de las ideas principales del proyecto y de garantiza
 
 Rol: Documentador
 
-Responsabilidad: Encargarse de la parte más técnica. Plasmar todas las ideas del grupo en los documentos requeridos. 
+Responsabilidades: Encargarse de la parte más técnica. Plasmar todas las ideas del grupo en los documentos requeridos. 
 
 - Harold Pinilla
 
@@ -39,7 +39,7 @@ Responsabilidad: Encargarse de la parte más técnica. Plasmar todas las ideas d
 
 Rol: Téster y programador
 
-Responsabilidad: Encargarse de la parte de programación junto con mi compañero Martin. 
+Responsabilidades: Encargarse de la parte de programación junto con mi compañero Martin. 
 
 - Martin Chafloque 
 
