@@ -7,6 +7,6 @@ Guaya:
 - Harold Pinilla
 - Martin Chafloque 
 
-![](https://imgur.com/CkConRZ)
+![](https://i.imgur.com/CkConRZ.jpg)
 -dsalkflskfjñdkjfasdf
 
